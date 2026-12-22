@@ -1,0 +1,13 @@
+name: nodehelix-provider
+kind: model-provider
+version: 1.0.0
+description: NodeHelix - DeepSeek, GLM and Seed chat models through one OpenAI-compatible API on a prepaid balance
+author: NodeHelix by Metatech
+license: MIT
+homepage: https://nodehelix.io/docs
+requires_hermes: ">=0.22.5"
+requires_env:
+  - name: NODEHELIX_API_KEY
+    description: NodeHelix API key (starts with nh_sk_; create one in AI Studio)
+    url: https://nodehelix.io/dashboard/ai
+    secret: true
