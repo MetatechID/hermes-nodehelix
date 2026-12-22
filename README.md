@@ -4,6 +4,8 @@
 
 This plugin is made by NodeHelix by Metatech, which runs the paid service. It is not affiliated with Nous Research.
 
+Step-by-step guide: [Run Hermes Agent on DeepSeek](https://nodehelix.io/lp/hermes-agent-deepseek?utm_source=github&utm_medium=readme).
+
 ## Install
 
 ```bash
